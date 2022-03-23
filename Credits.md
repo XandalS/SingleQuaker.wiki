@@ -1,0 +1,1 @@
+These WADs are not mine. I did not make them. Full credit to the creators, you can find the wads I used here https://www.quaddicted.com/files/wads/
