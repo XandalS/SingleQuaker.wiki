@@ -1,1 +1,3 @@
-Temp
+So for this section I had to go back and redo a good amount of what I had designed in the first place. Deciding that starting out in a box would be the best bet I started with that and began itterating small changes in the box one after the other. Examples of such changes were giving the Vore pillars around it so that the player could dispose of the bombs it spawned, putting in a drop so that the player knew what they were working to get back to in the level, making there be enemies at the bottom of the pit so that the player could fight against them and keep things interesting. After that I went about doing some of the more mechanic parts of the level like the drop bridge, or the elevator and doors which I still have plans for working on but needed to make sure that it worked by itself first.
+
+[Greybox Overview Video](https://youtu.be/3cQPeHcENuk)
