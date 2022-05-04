@@ -27,3 +27,4 @@ Try to make the elevator ride back up a bit more interesting so that it keeps th
 
 # Overall Takeaway
 I am on the right path but need to define the boss arena and upward elevator more. Other areas need minor tweaks but otherwise it all seems fine and ready for texturing.
+![image](https://user-images.githubusercontent.com/93745805/166613545-c7bfe822-067c-4f5d-8fb7-7fa13ab72249.png)
