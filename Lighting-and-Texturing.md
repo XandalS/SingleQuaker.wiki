@@ -1,0 +1,1 @@
+So for this phase of development I went around the level figuring out how to texture the level. To keep the factory theming working well I made it so that the top floor is more seeming 
