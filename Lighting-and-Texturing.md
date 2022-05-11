@@ -1,1 +1,4 @@
-So for this phase of development I went around the level figuring out how to texture the level. To keep the factory theming working well I made it so that the top floor is more seeming 
+So for this phase of development I went around the level figuring out how to texture the level. To keep the factory theming working well I made it so that the top floor is more seemingly metallic. As the player drops down its all rough stone till they find the elevator up. The floor at the bottom of the fall is also metal but more like a grate to try and imply that this is a type of sewage area.
+![image](https://user-images.githubusercontent.com/93745805/167741081-a1f2bab9-a725-4164-a04e-478bb15f020e.png)
+The next important spot worth mentioning is the security office which while being a bit of a difficult thing to understand I lit it to look like an office. The lighting helps to protray it as there is a flickering light in order to try and give the illusion that the textures actually work as lights rather then just looking "pretty".
+![image](https://user-images.githubusercontent.com/93745805/167741472-abb0cae1-48f7-4d71-bba9-347f18599d9e.png)
